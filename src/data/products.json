@@ -1,0 +1,64 @@
+[
+  {
+    "id": "M01",
+    "slug": "freesia-handbag",
+    "name": "Freesia Handbag",
+    "brand": "Milioiki",
+    "category": "Bags",
+    "style": "Summer Edition",
+    "image": "/images/tas/freesia-t01.jpg",
+    "description": "A crocheted handbag that combines beauty and craftsmanship with practical functionality. The design reflects the freesia flower, carrying bright and cheerful colors.",
+    "specs": [
+      {"label": "Size", "value": "17 x 12 x 14 cm"},
+      {"label": "Material", "value": "Premium Crocheted Yarn"},
+      {"label": "Nuance", "value": "Bright and Cheerful Colors"}
+    ]
+  },
+  {
+    "id": "M02",
+    "slug": "camila-tote",
+    "name": "Camila Tote Bag",
+    "brand": "Milioiki",
+    "category": "Bags",
+    "style": "Classic & Timeless",
+    "image": "/images/tas/camila-tote.jpg",
+    "description": "Its simple yet elegant design has a timeless appeal that is unaffected by seasonal trends, highlighting a beauty that remains perpetually relevant.",
+    "specs": [
+      {"label": "Size", "value": "33 x 3 x 33 cm"},
+      {"label": "Material", "value": "Premium Thread"},
+      {"label": "Design Focus", "value": "Timeless Style"}
+    ]
+  },
+  {
+    "id": "D01",
+    "slug": "spartacus-boots",
+    "name": "Spartacus Crocheted Boots",
+    "brand": "d'schön",
+    "category": "Shoes",
+    "style": "Semi-formal",
+    "image": "/images/sepatu/spartacus-s01.jpg",
+    "description": "Stylish design makes it easy to pair with various outfits, whether casual or semi-formal.",
+    "specs": [
+      {"label": "Material", "value": "Poly Yarn"},
+      {"label": "Sole Type", "value": "Rossi"},
+      {"label": "Crocheting Height", "value": "18 cm"},
+      {"label": "Available Sizes", "value": "36 to 40"}
+    ]
+  },
+  {
+    "id": "D02",
+    "slug": "pakarena-shoes",
+    "name": "Pakarena Ecoprint Shoes",
+    "brand": "d'schön",
+    "category": "Shoes",
+    "style": "Traditional & Modern",
+    "image": "/images/sepatu/pakarena-s10.jpg",
+    "description": "An attractive design combining traditional and modern elements, utilizing a dyeing technique that creates appealing gradients.",
+    "specs": [
+      {"label": "Material", "value": "Poly Yarn"},
+      {"label": "Sole Type", "value": "Pakarena"},
+      {"label": "Size", "value": "36 to 40"},
+      {"label": "Note", "value": "The patterns and colors of ecoprint leather cannot be replicated exactly."}
+    ]
+  }
+]
